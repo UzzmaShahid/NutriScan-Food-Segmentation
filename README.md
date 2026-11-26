@@ -9,14 +9,13 @@ Most fitness apps work great if you are logging something simple like a sandwich
 * **Instant Smart Cut-Out:** The AI automatically cuts out the exact shape of that food, separating it from the rest of the plate.
 * **Local Food Recognition:** A custom-trained model identifies regional favorites like Samosas, Omelettes, and Curries with high accuracy.
 * **Macro Tracking:** Automatically calculates your daily calories, protein, carbs, and fats, updating your progress rings instantly.
-<img width="393" height="206" alt="image" src="https://github.com/user-attachments/assets/2a92b872-0e12-4c8b-ba0a-e69fe7c30a46" />
+<img width="393" height="206" alt="Screenshot 2026-05-20 085537" src="https://github.com/user-attachments/assets/994376ba-a5bc-4306-b650-750884ad1c72" />
+
 <img width="393" height="206" alt="Screenshot 2026-05-20 085810" src="https://github.com/user-attachments/assets/7ddc7238-695c-4ce8-9400-329a63598a61" />
 
-<img width="394" height="476" alt="image" src="https://github.com/user-attachments/assets/6159ccbf-8ada-4c8d-8cf5-762adc071869" />
-<img width="394" height="476" alt="Screenshot 2026-05-20 085916" src="https://github.com/user-attachments/assets/cf67ce41-b418-41a8-b20e-6b711580fc68" />
+<img width="316" height="366" alt="Screenshot 2026-05-20 085836" src="https://github.com/user-attachments/assets/52a92745-6884-4670-a4b3-a431dfd30a53" />
 
-
-
+<img width="316" height="366" alt="Screenshot 2026-05-20 085916" src="https://github.com/user-attachments/assets/b5946280-f8ad-4e2a-b8a2-fbff24a23d9b" />
 
 ##  Project Structure
 ```text
